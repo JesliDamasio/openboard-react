@@ -1,0 +1,213 @@
+
+/* Configurações gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fafaf9;
+  color: #111111;
+  font-family: "Roboto Slab", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Cabeçalho */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  border-bottom: 1px solid #e5e5e3;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+/* Hero */
+.hero {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  max-width: 800px;
+  margin: 0 auto 16px;
+  font-size: 48px;
+}
+
+.hero p {
+  margin-bottom: 32px;
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  color: #ffffff;
+  background-color: #111111;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Rodapé */
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 24px 40px;
+  border-top: 1px solid #e5e5e3;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+/* Cartões de vagas */
+.vaga-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e3;
+  border-radius: 10px;
+}
+
+.vaga-empresa {
+  color: #666666;
+  font-size: 14px;
+}
+
+.vaga-card h3 {
+  margin: 8px 0;
+  font-size: 21px;
+}
+
+.vaga-salario {
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+.vaga-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vaga-tags span {
+  padding: 6px 10px;
+  background-color: #f0f0ee;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.vaga-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.vaga-footer small {
+  color: #777777;
+}
+
+/* Listagem de vagas */
+.vagas-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.vagas-section h2 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+.vagas-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 650px) {
+  .vagas-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Filtros */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filtros input,
+.filtros select {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #d8d8d5;
+  border-radius: 8px;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.filtros button {
+  padding: 12px 16px;
+  border: 1px solid #d8d8d5;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.filtros button:hover {
+  background: #eeeeeb;
+}
+
+.resultado-contador {
+  margin-bottom: 20px;
+  color: #666666;
+  font-size: 14px;
+}
+body {
+  outline: 5px solid red;
+}
+}

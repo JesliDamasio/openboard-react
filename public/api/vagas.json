@@ -1,0 +1,102 @@
+
+[
+  {
+    "id": 1,
+    "empresa": "SATC Labs",
+    "cargo": "Desenvolvedor Front-end",
+    "salario": "R$ 4.000-6.000",
+    "modelo": "Híbrido",
+    "tipo": "Efetivo",
+    "area": "Engenharia",
+    "publicada": "2d",
+    "descricao": "Desenvolvimento de interfaces web utilizando React e JavaScript."
+  },
+  {
+    "id": 2,
+    "empresa": "TechSul",
+    "cargo": "Desenvolvedor Back-end",
+    "salario": "R$ 5.000-8.000",
+    "modelo": "Remoto",
+    "tipo": "Efetivo",
+    "area": "Engenharia",
+    "publicada": "1d",
+    "descricao": "Desenvolvimento de APIs e integração com bancos de dados."
+  },
+  {
+    "id": 3,
+    "empresa": "Inova Digital",
+    "cargo": "Estagiário de Desenvolvimento",
+    "salario": "R$ 1.500-2.000",
+    "modelo": "Presencial",
+    "tipo": "Estágio",
+    "area": "Engenharia",
+    "publicada": "3d",
+    "descricao": "Apoio no desenvolvimento e manutenção de sistemas."
+  },
+  {
+    "id": 4,
+    "empresa": "Creative Studio",
+    "cargo": "Product Designer",
+    "salario": "R$ 4.000-6.000",
+    "modelo": "Remoto",
+    "tipo": "Efetivo",
+    "area": "Design",
+    "publicada": "2d",
+    "descricao": "Criação de interfaces e experiências digitais."
+  },
+  {
+    "id": 5,
+    "empresa": "Pixel House",
+    "cargo": "Estagiário de Design",
+    "salario": "R$ 1.200-1.800",
+    "modelo": "Híbrido",
+    "tipo": "Estágio",
+    "area": "Design",
+    "publicada": "4d",
+    "descricao": "Auxílio na criação de materiais gráficos e interfaces."
+  },
+  {
+    "id": 6,
+    "empresa": "Visual Tech",
+    "cargo": "Designer Gráfico",
+    "salario": "R$ 3.000-4.500",
+    "modelo": "Presencial",
+    "tipo": "Temporário",
+    "area": "Design",
+    "publicada": "5d",
+    "descricao": "Desenvolvimento de peças visuais para campanhas digitais."
+  },
+  {
+    "id": 7,
+    "empresa": "Gestão Inteligente",
+    "cargo": "Analista Administrativo",
+    "salario": "R$ 3.500-5.000",
+    "modelo": "Híbrido",
+    "tipo": "Efetivo",
+    "area": "Gestão",
+    "publicada": "1d",
+    "descricao": "Organização de processos administrativos e relatórios."
+  },
+  {
+    "id": 8,
+    "empresa": "StartUp SC",
+    "cargo": "Estagiário de Gestão",
+    "salario": "R$ 1.400-1.900",
+    "modelo": "Presencial",
+    "tipo": "Estágio",
+    "area": "Gestão",
+    "publicada": "3d",
+    "descricao": "Suporte nas atividades administrativas e financeiras."
+  },
+  {
+    "id": 9,
+    "empresa": "Future Business",
+    "cargo": "Consultor de Projetos",
+    "salario": "R$ 4.500-6.500",
+    "modelo": "Remoto",
+    "tipo": "Temporário",
+    "area": "Gestão",
+    "publicada": "6d",
+    "descricao": "Planejamento e acompanhamento de projetos empresariais."
+  }
+]
