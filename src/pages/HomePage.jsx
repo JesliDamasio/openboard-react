@@ -2,6 +2,8 @@
 import { Link } from "react-router";
 import Hero from "../components/Hero";
 import Vagas from "../components/Vagas";
+import News from "../components/News";
+import Depoimentos from "../components/Depoimentos";
 
 function HomePage() {
   return (
@@ -16,6 +18,10 @@ function HomePage() {
       </Hero>
 
       <Vagas />
+
+      <News />
+
+      <Depoimentos />
     </>
   );
 }
