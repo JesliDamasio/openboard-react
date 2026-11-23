@@ -18,5 +18,13 @@ export async function buscarVagas() {
 export async function buscarVaga(id) {
   const vagas = await buscarVagas();
 
-  return vagas.find((vaga) => vaga.id === Number(id));
+  const vagasSalvas = JSON.parse(
+    localStorage.getItem("vagasPublicadas") || "[]"
+  );
+
+  const todasVagas = [...vagasSalvas, ...vagas];
+
+  return todasVagas.find(
+    (vaga) => vaga.id === Number(id)
+  );
 }

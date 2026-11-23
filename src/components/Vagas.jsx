@@ -16,7 +16,12 @@ function Vagas() {
     async function carregarVagas() {
       try {
         const dados = await buscarVagas();
-        setVagas(dados);
+
+        const vagasSalvas = JSON.parse(
+            localStorage.getItem("vagasPublicadas") || "[]"
+        );
+
+  setVagas([...vagasSalvas, ...dados]);
       } catch (error) {
         setErro(error.message);
       } finally {

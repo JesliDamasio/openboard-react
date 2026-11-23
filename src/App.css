@@ -289,4 +289,162 @@ a {
     min-width: 0;
     width: 100%;
   }
+  
+}
+
+/* Detalhes da vaga */
+.detalhe-vaga {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+}
+
+.voltar-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #555555;
+}
+
+.voltar-link:hover {
+  text-decoration: underline;
+}
+
+.detalhe-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 36px;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e3;
+  border-radius: 10px;
+}
+
+.detalhe-card h1 {
+  font-size: 36px;
+}
+
+.detalhe-salario {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.detalhe-descricao {
+  padding-top: 20px;
+  border-top: 1px solid #e5e5e3;
+}
+
+.detalhe-descricao h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.detalhe-descricao p {
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .detalhe-card {
+    padding: 22px;
+  }
+
+  .detalhe-card h1 {
+    font-size: 28px;
+  }
+}
+
+/* Cadastro de vagas */
+.cadastro-section {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+}
+
+.cadastro-section h1 {
+  margin-bottom: 12px;
+  font-size: 32px;
+}
+
+.cadastro-section > p {
+  margin-bottom: 30px;
+  color: #666666;
+}
+
+.cadastro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e3;
+  border-radius: 10px;
+}
+
+.cadastro-form label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.cadastro-form input,
+.cadastro-form select,
+.cadastro-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8d8d5;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.cadastro-form textarea {
+  resize: vertical;
+}
+
+.cadastro-form .btn {
+  margin-top: 12px;
+}
+
+.cadastro-erro {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.cadastro-section > .vaga-card {
+  margin: 24px 0;
+}
+
+@media (max-width: 500px) {
+  .cadastro-form {
+    padding: 20px;
+  }
+
+  .cadastro-section h1 {
+    font-size: 26px;
+  }
+}
+
+/* Página 404 */
+.pagina-404 {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.pagina-404 h1 {
+  font-size: 100px;
+  color: #2563eb;
+  margin: 0;
+}
+
+.pagina-404 h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.pagina-404 p {
+  color: #666;
+  margin-bottom: 25px;
 }
