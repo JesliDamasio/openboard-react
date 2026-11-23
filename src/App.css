@@ -80,20 +80,6 @@ a {
   border-top: 1px solid #e5e5e3;
 }
 
-/* Responsividade */
-@media (max-width: 768px) {
-  .header {
-    padding: 16px 20px;
-  }
-
-  .hero {
-    padding: 70px 20px;
-  }
-
-  .hero h1 {
-    font-size: 32px;
-  }
-
 /* Cartões de vagas */
 .vaga-card {
   display: flex;
@@ -163,12 +149,6 @@ a {
   gap: 20px;
 }
 
-@media (max-width: 650px) {
-  .vagas-lista {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* Filtros */
 .filtros {
   display: flex;
@@ -207,9 +187,6 @@ a {
   color: #666666;
   font-size: 14px;
 }
-body {
-  outline: 5px solid red;
-}
 
 /* Newsletter */
 .newsletter-form {
@@ -236,17 +213,6 @@ body {
 .newsletter-sucesso {
   color: #15803d;
   font-weight: bold;
-}
-
-@media (max-width: 500px) {
-  .newsletter-form {
-    flex-direction: column;
-  }
-
-  .newsletter-form input {
-    min-width: 0;
-    width: 100%;
-  }
 }
 
 /* Depoimentos */
@@ -289,10 +255,38 @@ body {
   font-size: 13px;
 }
 
+/* Responsividade */
 @media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
   .depoimentos-lista {
     grid-template-columns: 1fr;
   }
 }
 
+@media (max-width: 650px) {
+  .vagas-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input {
+    min-width: 0;
+    width: 100%;
+  }
 }
