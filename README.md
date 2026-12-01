@@ -1,16 +1,101 @@
-# React + Vite
+# OpenBoard React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de divulgação e gerenciamento de vagas de emprego, desenvolvido utilizando React e Vite.
 
-Currently, two official plugins are available:
+## Integrantes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Jesli
+- Jean
 
-## React Compiler
+## Sobre o projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O OpenBoard é uma aplicação web desenvolvida com o objetivo de facilitar a visualização, pesquisa e divulgação de oportunidades de emprego.
 
-## Expanding the ESLint configuration
+A plataforma permite que os usuários consultem vagas disponíveis, realizem pesquisas por títulos e filtrem oportunidades conforme categorias e modalidades de trabalho.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Também oferece um formulário para cadastro de novas vagas.
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- React Router
+- LocalStorage
+- ESLint
+
+## Funcionalidades
+
+- Listagem de vagas disponíveis.
+- Pesquisa de vagas por título.
+- Filtros por categoria e modalidade.
+- Cadastro de novas oportunidades.
+- Visualização dos detalhes das vagas.
+- Armazenamento local de vagas cadastradas.
+- Formulário de newsletter com validação.
+- Página de erro 404 para rotas inexistentes.
+- Layout responsivo.
+
+## Estrutura do projeto
+
+```text
+openboard-react/
+├── public/
+│   └── api/
+│       └── vagas.json
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── services/
+│   └── App.jsx
+├── package.json
+└── vite.config.js
+```
+
+## Como executar o projeto
+
+### 1. Clonar o repositório
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+### 2. Entrar na pasta
+
+```bash
+cd openboard-react
+```
+
+### 3. Instalar as dependências
+
+```bash
+npm install
+```
+
+### 4. Executar a aplicação
+
+```bash
+npm run dev
+```
+
+### 5. Gerar versão de produção
+
+```bash
+npm run build
+```
+
+## Validação do projeto
+
+Para verificar possíveis problemas no código:
+
+```bash
+npm run lint
+```
+
+## Considerações finais
+
+O projeto OpenBoard React foi desenvolvido como atividade acadêmica, colocando em prática conceitos de desenvolvimento front-end, componentização, organização de código, gerenciamento de rotas e construção de interfaces utilizando React.
